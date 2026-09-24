@@ -424,11 +424,35 @@ After the Forge is cleared of trouble, [[Whimsical]] collects a shitload of Adam
 
 **The Offer.** The Balor speaks. It has defeated its foe, it tells the Scions, and if they surrender, it will walk away in peace. If they wish to fight, it will face them. The Scions answer as one: they will face the demon.
 
-## **Session 87.** TBD
+## **Session 87.** Finale at the Old Palace
 
 \*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (September 16th, 2026)
 
-The fight continues under the factory and into the sealed Old Palace, a challenged Balor ensues combat with the Solar Scions - 
+The battle spills down out of the ruined Demon Core, along the **Old Palace Bridge**, and deeper still into the sealed halls the occupation never opened. The **[[Balor]]** takes up the Scions' challenge and meets them head on. **[[Thirteen]]** falls early and is hauled back to his feet by **[[Whimsical|Whimsy]]**'s **Energizing Pollen**. **[[Diallos]]**, **[[Milodious Aureon|Milodius]]**, and **[[Virtus Tenebris|Virtus]]** hammer the demon until it staggers, and **[[Bartholomew|Bart]]** delivers what looks like the killing blow. The Balor slumps.
+
+The Scions approach the body. **[[Silas Clemens|Silas]]** feels something straining inside it: **[[Zenith Aastrika|Aastrika]]'s soul**, pulling toward the crown he carries. He reaches in and tears a **sliver** of her free. Then the corpse moves. The Balor burns what is left of the Monk of Flame to haul itself back to half its strength, and the fight begins again.
+
+This time it looks at Silas and sees what he truly is: a vessel with many souls inside him. It wants them. It teleports across the bridge after him and lashes his allies aside with its **flame whip**, clearing its path to him.
+
+**Virtus** shouts up into the dark for help. What falls first is a **pipe**, turning end over end. What follows is the shadow of an adult red dragon: **[[Umbrasax]]** comes down on the demon like a dropped mountain, and the two giants of the fight crash together. **Milodius** holds a healing spell ready for whoever goes down next.
+
+The Balor twists out of the dragon's grip and lands in Silas's escape route. **Virtus** throws herself between them, shields raised. **Bart** steps into the danger at her side and lands another **Thunderous Smite**, and the thunder finds the weak place in the demon: its mirror-flesh cracks, and with it the tie that binds it to the [[Mirror Realm]]. **Umbrasax** tells **Diallos** to climb onto his back, and Diallos, who looks far too pleased about riding a dragon, does exactly that.
+
+**Shattered Horns.** The demon comes through the vanguard anyway and strikes at Silas. With the last of his magic Silas throws up a **Shield**, and the **lightning blade** glances off him. Then he answers with a sixth-level **Shatter**, and the Balor's horns come apart in the sound. Virtus quietly collects the pieces afterward.
+
+**Final Offering.** Silas runs. The Balor teleports after him and finds **Thirteen** waiting behind it. Battered down to almost nothing, he drives his **Soulforged Greatsword** home in a **Final Offering**, spending everything he has left. The demon stumbles. Thirteen falls with it. **Milodius** calls to him over the noise, *"Get up. One more time,"* and Thirteen comes back from the line between living and dying: too weak to keep fighting, strong enough to stand and face the thing.
+
+**One Last Blow.** **Whimsy** sheds her Wild Shape, takes up her giant maul, **Natu's Grace**, and brings it down. The Balor dies at last. Its body shatters and burns, what it is goes back through the glass to the Mirror, and the blast lays out most of the Scions where they stand. **Diallos** and **Virtus** move among their friends, tending wounds. **Umbrasax** is proud to have fought beside them, and eager to see the rest of the Old Palace.
+
+**The Forgotten King.** The Scions go looking for somewhere to finally take a *Long Rest*, believing the sealed palace abandoned. It is not. On a throne he cannot leave, held there by some foul dark magic, sits **[[King Dumaclath]]**, undead and waiting. **Whimsy**, who has walked these halls before and knew the king in another life, introduces herself, and tells him that **[[Editor Rupert]]** is alive and still searching for his body. King Dumaclath invites the Soul Shepherds to rest in his forgotten palace, to tend their wounds and plan what comes next.
+
+## **Session 88.** The Forgotten King
+\*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (September 23rd, 2026)
+
+
+
+
+
 
 
 

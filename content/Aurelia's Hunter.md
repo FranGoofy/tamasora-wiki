@@ -1,6 +1,8 @@
 ---
 publish: true
-aliases: [Jean, The Silent Princess]
+aliases:
+  - Jean
+  - The Silent Princess
 ---
 > [!infobox] Jean
 >
