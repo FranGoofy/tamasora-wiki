@@ -447,7 +447,30 @@ The Balor twists out of the dragon's grip and lands in Silas's escape route. **V
 **The Forgotten King.** The Scions go looking for somewhere to finally take a *Long Rest*, believing the sealed palace abandoned. It is not. On a throne he cannot leave, held there by some foul dark magic, sits **[[King Dumaclath]]**, undead and waiting. **Whimsy**, who has walked these halls before and knew the king in another life, introduces herself, and tells him that **[[Editor Rupert]]** is alive and still searching for his body. King Dumaclath invites the Soul Shepherds to rest in his forgotten palace, to tend their wounds and plan what comes next.
 
 ## **Session 88.** The Forgotten King
+
 \*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (September 23rd, 2026)
+
+**The King on the Throne.** In the sealed halls beneath [[The Old Palace]], the [[Soul Shepherds]] tend their wounds and put their questions to the undead king. **[[Diallos]]** asks first, and the answer is not the one anyone wants: **[[King Dumaclath]]** does not know how the curse was worked on him, or by whose hand. He knows only what it costs. He never left the throne, he died in it, and whatever holds him there has not let him rise since.
+
+**[[Whimsical|Whimsy]]** tells the good king plainly why the Scions came to [[Jupiter]]: to break **[[Cloudbeard]]** and to pull his son off the throne above. Dumaclath, who has had nothing but that son's voice coming through the ceiling for fifteen years, hears her out.
+
+**The Regents Answer.** **[[Silas Clemens|Silas]]** has carried two dead monarchs since the [[Deep Hall of the Regents]]: **Queen Orga the Deep-Seer** and **King Morgan the Builder**, who asked to be brought to Dumaclath and have now arrived. Silas speaks with them, and they give their answer in front of the man they came for. They are willing to stand with him. The seventh pedestal in the Hall has been empty a long while, and the king missing from it is no longer alone.
+
+Then the Ink-Radio finds them, tinny and enormous at once, coming down through the broken factory floor into a palace that was meant to be forgotten. **[[Traitor King Dumac]]** is speaking to the whole of [[Hipolum-Dhrum]]:
+
+> _"There was a thing beneath the Forge. It was chained there for your protection, it fed this city for fifteen years, and last night it broke its chains. General [[Zenith Aastrika]] died holding it. She did not fail. And it did not get out alone: the casteless carried it out. The [[Forvivlad]] you saw in your streets this morning, weeping, embracing, telling you they are free, they are what came out of that Forge, and every one of them is carrying it. So, by the word of your king. **The Dhrumway is closed. The Heights are sealed. No Forvivlad is to be sheltered, fed, spoken to, or touched**. And to any subject who gives me the names of those who opened the way: citizenship, the Frozen Shell, your children born above the ice. At dawn, the slag gates of the Old Palace will be opened, and everything beneath my father's house will be filled, and sealed, and forgotten. There is nothing beneath that Palace that I have not already grieved. Sleep well, children. Your king is awake."_
+
+He blames the dwarves the Scions freed, he promises to pour slag onto the hall his father is sitting in, it is his "mourning". ***He still has no idea the Soul Shepherds exist.***
+
+**Nothing Left to Lose.** With dawn coming for the palace, **Silas** makes the king an offer: he is himself a phylactery, and he can carry a soul where a body cannot go. Dumaclath accepts. He has nothing left to lose, and it is the one way around the curse that has held him to the chair for fifteen years. Silas absorbs the King's soul, and the body is finally left behind on the throne.
+
+**The Road Up.** The Scions gather themselves and set their course for the frozen surface, to find [[Traitor King Dumac|Dumac]] and finish it.
+
+## **Session 89.** ???
+\*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (September 30th, 2026)
+
+The [[Soul Shepherds]] find an adandoned air shaft leading to surface - [[Whimsical]] throws herself down the duct and breaks through the rubble with her new maul, **Natu's Grace**, releasing a swift burst of air that propels her up the tunnel. The rest of the Scions follow up with their *Glidecloaks* - [[Diallos]] attunes to the air, becoming one with it, like a tranquil leaf in a gale, a whizzes past Whimsical. The top of the lift has ice that Diallos breaks through with a focused fist with [[Virtus Tenebris|Virtus]]'s words of leadership, releasing the hot air into the frigid surface of Carapax. While in the Titan's sky for some brief seconds, he assesses the cold landscape and softly lands in the snow. Virtus carries Thirteen while flying up. Silas and Bartholomew most use their glidecloaks. Milodius flies up with his wings.
+
 
 
 
