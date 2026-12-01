@@ -466,10 +466,27 @@ He blames the dwarves the Scions freed, he promises to pour slag onto the hall h
 
 **The Road Up.** The Scions gather themselves and set their course for the frozen surface, to find [[Traitor King Dumac|Dumac]] and finish it.
 
-## **Session 89.** ???
+## **Session 89.** A Breath of Fresh Air
 \*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (September 30th, 2026)
 
-The [[Soul Shepherds]] find an adandoned air shaft leading to surface - [[Whimsical]] throws herself down the duct and breaks through the rubble with her new maul, **Natu's Grace**, releasing a swift burst of air that propels her up the tunnel. The rest of the Scions follow up with their *Glidecloaks* - [[Diallos]] attunes to the air, becoming one with it, like a tranquil leaf in a gale, a whizzes past Whimsical. The top of the lift has ice that Diallos breaks through with a focused fist with [[Virtus Tenebris|Virtus]]'s words of leadership, releasing the hot air into the frigid surface of Carapax. While in the Titan's sky for some brief seconds, he assesses the cold landscape and softly lands in the snow. Virtus carries Thirteen while flying up. Silas and Bartholomew most use their glidecloaks. Milodius flies up with his wings...
+The [[Soul Shepherds]] find an abandoned air shaft leading to the surface - [[Whimsical]] throws herself down the duct and breaks through the rubble with her new maul, **Natu's Grace**, releasing a swift burst of air that propels her up the tunnel. The rest of the Scions follow up with their *Glidecloaks* - [[Diallos]] attunes to the air, becoming one with it, like a tranquil leaf in a gale, and soars past Whimsical. The top of the lift has ice that Diallos breaks through with a focused fist with [[Virtus Tenebris|Virtus]]'s words of leadership, releasing the hot air into the frigid surface of Carapax. While in the Titan's sky for some brief seconds, he assesses the cold landscape and softly lands in the snow. Virtus carries Thirteen while flying up. Silas and Bartholomew must use their glidecloaks. Milodius flies up with his wings...
+
+On the snowy surface, they encounter a weird creature whose limbs are separated and lost in the snow (his torso, his legs, and his head are missing) - the creature is uncovered from the snow and his limbs run away. 
+
+They walk to an abandoned **West Watchtower** overlooking the massive crater where [[Hipolum-Dhrum]] was built. They go up the watchtower for refuge from the cold - inside, they find a warm hearth and a cobwebbed lair - Diallos is initially wary, but soon realizes they are in the lair of a friend: [[Jingma]], who has escaped onto the surface from the Capital. 
+
+[[Silas Clemens|Silas]] uses the **Crown of Aastrika** to find the location of every flame within 10 miles of him, so he can teleport to them later. 
+
+[[Jingma]] sells the Scions goods to ready them for the trek up to the **Crystal Surface Palace** where [[Traitor King Dumac]] resides: 
+
+- **[[Thirteen]]:** a **Glidecloak** (200 gp), two **Potions of Cold Resistance** (500 gp), and a **Willowshade Fruit** (10 gp).
+- **[[Whimsical|Whimsy]]:** **Boots of the Winterlands** (300 gp) and a **Willowshade Fruit** (10 gp).
+- **[[Diallos]]:** the **Grandmaster's Quiver** (2,500 gp) and a **Potion of Cold Resistance** (250 gp). He also acquires the **Helmet of Dual Fates** and a map of **Jupiter's Surface** (150 gp) Adv. on Survival, and holds Notice at 0.
+- **[[Silas Clemens|Silas]]:** a **Frosty Top Hat** (400 gp), a **Treant Arrow** (50 gp), and a **Lesser Potion of Mana** (free).
+
+**Whimsy** and **[[Bartholomew|Bart]]** both work their charm along the way, Bart most persuasively of all, and the Soul Shepherds spend 4,370 gp at **Jingma's Golden Goods**. **Silas** brings out his **Ink Well of Damocles**, whose charmed words make their first reader believe whatever is written, and **Jingma**'s will is put to the test. Moments later, the **Lesser Potion of Mana** changes hands without a single coin.
+
+Meanwhile, **[[Milodious Aureon|Milodius]]**'s fame in the [[Skysea]] continues to grow. (*Renown +1, now 15*)
 
 
 
