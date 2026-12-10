@@ -1,6 +1,9 @@
 ---
 publish: true
 ---
+> [!infobox] Magus Xor'Ocu
+> ![[Magus Xor'Ocu.webp]]
+
 # Magus Xor'Ocu
 
 *Nirvana's Fomorian General — The Beholder*

@@ -3,6 +3,11 @@ publish: true
 ---
 The **Kekoa** are a race of burly hunter-gatherers who wander the [[Skysea]] in tribes, trading furs, meats, and handicrafts with both the Giants and the Dwarves. They are a competitive culture that simultaneously embraces the importance of the tribe and the worth of the individual.
 
+## Clans of Jupiter
+- [[Clan Brokoa]]: the fighters.
+- [[Clan Tordamauna]]: the mountain.
+- [[Clan an Craihale]]: the Heights.
+
 ## Culture & Philosophy
 - **The Giant Reckoning**: Kekoa are haunted by an innate desire to outdo their past selves. This physical manifestation appears on their faces as fissures or glowing marks when they fail themselves—a sign of shame but also spiritual power if channeled correctly.
 - **[[Pōpō Pele]]**

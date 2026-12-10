@@ -117,11 +117,12 @@ Khemmis displays extreme passion in defending Shrim and Baal's tenets. Though he
 - Khemmis originally wielded a great-sword.
 - Khemmis was once in possession of the four Cardinal Oysters, but lost them when he traded them in a bazaar in Looselaw. He has spent quite some time searching for them since then.
 - Khemmis has an acquired taste for sea-water. The rest of the crew tell him its unhealthy, but his 20 strength score and 16 constitution score say otherwise.
-
+%%
 ## Current State
 
 What became of Khemmis after the fall of [[Weastworld]] is a matter of considerable debate among the [[Sky Pirates]] of the [[Skysea]], none of whom can agree on anything except that the Ram of Stygia does not simply disappear.
 
-Some claim he sailed willingly into the [[World Tempest]] alongside the rest of the crew. Others insist they have seen him — vine-covered, horn glinting gold, drifting alone through the outer sky — though no two accounts agree on where. There are those who believe Baal did not merely dwell within him but consumed him entirely, and that whatever Khemmis was is long gone, replaced by something older and greener and far less interested in people.
+Some claim he sailed willingly into the [[World Tempest]] alongside the rest of the crew. Others insist they have seen him; vine-covered, horn glinting gold, drifting alone through the outer sky - though no two accounts agree on where. There are those who believe Baal did not merely dwell within him but consumed him entirely, and that whatever Khemmis was is long gone, replaced by something older and greener and far less interested in people.
 
-What is known — what the stories agree on — is that [[Cloudbeard]] is not the only one who keeps illustrated tomes of his exploits hidden from prying eyes. The name Khemmis still surfaces in dark places: in the ruins of [[The Lost Sea Beneath the Clouds]], in the warnings carved into the hulls of ships that dared challenge the Weast, and in the quiet prayers of those who once called him brother. Whether he is dead, unreachable, or simply biding his time, none of these possibilities comfort the people who thought of his great deeds.
+The name Khemmis still surfaces in dark places: in the ruins of [[The Lost Sea Beneath the Clouds]], in the warnings carved into the hulls of ships that dared challenge the Weast, and in the quiet prayers of those who once called him brother. Whether he is dead, unreachable, or simply biding his time, none of these possibilities comfort the people who thought of his great deeds.
+%%

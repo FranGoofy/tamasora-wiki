@@ -138,7 +138,7 @@ Virtus reads it twice. She folds it carefully and says nothing for a long moment
 
 In a quieter corner of the Library, **[[Thirteen]]** makes his own discovery. Behind a false stone hollow, half-hidden in the architecture of the shelves, he finds the **'Church Killer' manuscript**: a heretical text that contradicts official [[Ecclesia Solari]] doctrine on [[Saint Brasser the Ambrosius]]. His Soul-Sword vibrates violently in proximity to it, resonating with something inside the pages that the blade seems to recognize. Thirteen tucks it under his arm and says nothing to the others. Inside the binding is a **Spell Scroll of Commune**, and the manuscript itself names _two_ high-ranking Solari conspirators involved in Brasser's poisoning, not one, as has always been assumed. One name is **half-burned away**, visible only as a partial seal, its identity an open wound. The other is **fully legible**: an older [[Solari Inquisitor]] named [[Vincent of Damocles]], likely dead by now, though his family remains active in [[Astraloftum]] politics.
 
-In the Hall of Statues leading back through the Library, the Soul Shepherds encounter a [[Kekoa]] warrior named **Thorfinn** - built like a monument and carrying himself with the ease of someone who has never lost a fight. He extends a formal offer: a place on his **[[Pōpō Pele]]** team. The Shepherds decline respectfully; they have more pressing matters. But Thorfinn takes no offense. The offer remains open. They can seek him out at [[Hipolum-Dhrum]], at the [[Grand Aletop]], whenever the time feels right.
+In the Hall of Statues leading back through the Library, the Soul Shepherds encounter a [[Kekoa]] warrior named **[[Thorfin|Thorfinn]]** - built like a monument and carrying himself with the ease of someone who has never lost a fight. He extends a formal offer: a place on his **[[Pōpō Pele]]** team. The Shepherds decline respectfully; they have more pressing matters. But Thorfinn takes no offense. The offer remains open. They can seek him out at [[Hipolum-Dhrum]], at the [[Grand Aletop]], whenever the time feels right.
 
 With the library's revelations still settling, **Silas** gathers his resolve and moves among the four monks who had offered themselves earlier, asking for their consent one final time. Each gives it freely. Silas **absorbs their four souls**, adding their essence to the growing constellation within him.
 
@@ -473,7 +473,7 @@ The [[Soul Shepherds]] find an abandoned air shaft leading to the surface - [[Wh
 
 On the snowy surface, they encounter a weird creature whose limbs are separated and lost in the snow (his torso, his legs, and his head are missing) - the creature is uncovered from the snow and his limbs run away. 
 
-They walk to an abandoned **West Watchtower** overlooking the massive crater where [[Hipolum-Dhrum]] was built. They go up the watchtower for refuge from the cold - inside, they find a warm hearth and a cobwebbed lair - Diallos is initially wary, but soon realizes they are in the lair of a friend: [[Jingma]], who has escaped onto the surface from the Capital. 
+They walk to an abandoned **East Watchtower** overlooking the massive crater where [[Hipolum-Dhrum]] was built. They go up the watchtower for refuge from the cold - inside, they find a warm hearth and a cobwebbed lair - Diallos is initially wary, but soon realizes they are in the lair of a friend: [[Jingma]], who has escaped onto the surface from the Capital. 
 
 [[Silas Clemens|Silas]] uses the **Crown of Aastrika** to find the location of every flame within 10 miles of him, so he can teleport to them later. 
 
@@ -486,10 +486,12 @@ They walk to an abandoned **West Watchtower** overlooking the massive crater whe
 
 **Whimsy** and **[[Bartholomew|Bart]]** both work their charm along the way, Bart most persuasively of all, and the Soul Shepherds spend 4,370 gp at **Jingma's Golden Goods**. **Silas** brings out his **Ink Well of Damocles**, whose charmed words make their first reader believe whatever is written, and **Jingma**'s will is put to the test. Moments later, the **Lesser Potion of Mana** changes hands without a single coin.
 
+**Jingma** weaves the Scions **cobweb bedrolls** by the hearth, should they wish for a small respite before the trek.
+
 Meanwhile, **[[Milodious Aureon|Milodius]]**'s fame in the [[Skysea]] continues to grow. (*Renown +1, now 15*)
 
-
-
+## **Session 90.** ???
+\*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (December 9th, 2026)
 
 
 

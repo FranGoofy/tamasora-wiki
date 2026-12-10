@@ -1,6 +1,9 @@
 ---
 publish: true
 ---
+> [!infobox] Groin the Brewer
+> ![[Groin the Brewer.webp]]
+
 *Dwarven Barkeep — [[Inverted Temple]] Alchemical Library*
 
 **Groin the Brewer** is a grizzled, cantankerous Dwarven Brewer who operates out of the Alchemical Library of the [[Inverted Temple]], the [[Bhan-Ember]] and [[Scribes]] resistance base in [[Jupiter]]'s [[Undershell]]. He is the Alchemical Library's self-appointed guardian and the last living keeper of the Ambrosius brewing traditions.

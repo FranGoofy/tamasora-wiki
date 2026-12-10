@@ -25,6 +25,7 @@ Silas became a living Soul Phylactery during the events on [[Aluminux]], when he
 
 Souls currently carried include (among others):
 - **Queen Orga the Deep-Seer** and **King Morgan the Builder** — Dwarven kings from the [[Deep Hall of the Regents]], who volunteered to fight for Jupiter's future. Their presence makes Silas resonate near the empty King Dumaclath dais in the [[Inverted Temple|Hall of Statues]].
+- **[[King Dumaclath]]**: Absorbed in the sealed halls beneath [[The Old Palace]], leaving his undead body behind on the throne he was cursed to.
 - **Souls of fallen Solari soldiers** from the Fomorian Invasion.
 - **Timothy Lockeheart** — a fallen Inquisition soldier whose soul powered a supercharged Firebolt that saved Silas's life.
 
@@ -50,7 +51,7 @@ Talleah was rescued from the Count's household by [[Jaz'Farrah]], and chose to f
 [[Vincent of Damocles]] approached Silas on Astraloftum and told him: *"A clue for Paradise is hidden inside the [[Project A.R.K.|airship]]."* He also told Silas not to neglect his sister. Vincent then provided wine and Silas passed out drunk on the roof of the Abbey.
 
 **Current State — Jupiter.**
-Silas is at the [[Inverted Temple]], having just successfully cured [[Ribny]] and overcome his vampiric fear. He carries Queen Orga and King Morgan's souls, which resonate near the empty King Dumaclath dais in the Hall of Statues. He is aware of [[Abathur]]'s corruption below [[Lake Ruthaba]] and of the heretical manuscript hidden in the Alchemical Library that [[Thirteen]]'s Soul-Sword reacted to. He previously fished at Lake Ruthaba — catching a mutated fish and losing his fishing rod to something enormous in the depths.
+Silas is on [[Carapax]]'s frozen surface at [[Jingma]]'s watchtower, preparing for the trek to the Crystal Surface Palace to face [[Traitor King Dumac]]. He carries three Dwarven monarchs: Queen Orga, King Morgan, and now [[King Dumaclath]]. He claimed **Aastrika's Crown** from [[Zenith Aastrika]], later tore a sliver of her soul from the [[Balor]], and can use the crown to find every flame within 10 miles. He declined [[Abathur]]'s pact beneath [[Lake Ruthaba]], but gave his word that the Soul Shepherds will come if Abathur is attacked in his home, and he carries [[the Talker]] in his wine bottle. [[Magi]] has since offered him reconciliation, and he refused.
 
 ---
 

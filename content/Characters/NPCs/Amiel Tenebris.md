@@ -10,6 +10,7 @@ publish: true
 > | **Class** | [[Solar Scions\|Solar Scion]] / Fighter / Artificer |
 > | **Deity** | [[Tekk]] |
 > | **House** | [[Tenebris Estate]] |
+> | **Clan** | [[Clan an Craihale]] |
 > | **Partner** | [[Zariel Tenebris]] |
 > | **Children** | [[Virtus Tenebris]], [[Animus Tenebris]] |
 > | **Status** | Missing (10 years) |
