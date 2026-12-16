@@ -491,7 +491,7 @@ They walk to an abandoned **East Watchtower** overlooking the massive crater whe
 Meanwhile, **[[Milodious Aureon|Milodius]]**'s fame in the [[Skysea]] continues to grow. (*Renown +1, now 15*)
 
 ## **Session 90.** ???
-\*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (December 9th, 2026)
+\*18 Everbloom 312 (Day 73 since the formation of the [[Soul Shepherds]])  Game Date: (December 16th, 2026)
 
 
 
